@@ -18,9 +18,9 @@
 | 1 | `[Họ tên Thành viên 1 - Đổng Thành Nhân]` | `[MSSV]` | **Thành viên 1:** mô hình và dữ liệu |
 | 2 | `[Họ tên Thành viên 2]` | `[MSSV]` | **Thành viên 2:** Non-preemptive|
 | 3 | `[Họ tên Thành viên 3]` | `[MSSV]` | **Thành viên 3:** Preemptive và hiệu năng |
-| 4 | `[Họ tên Thành viên 4]` | `[MSSV]` | **Thành viên 3:** Starvation và đánh giá|
-| 5 | `[Họ tên Thành viên 5]` | `[MSSV]` | **Thành viên 3:** Giao diện và trực quan hóa|
-| 6 | `[Họ tên Thành viên 6]` | `[MSSV]` | **Thành viên 3:**Kiểm thử và tổng hợp|
+| 4 | `[Họ tên Thành viên 4]` | `[MSSV]` | **Thành viên 4:** Starvation và đánh giá|
+| 5 | `[Họ tên Thành viên 5]` | `[MSSV]` | **Thành viên 5:** Giao diện và trực quan hóa|
+| 6 | `[Họ tên Thành viên 6]` | `[MSSV]` | **Thành viên 6:**Kiểm thử và tổng hợp|
 
 ### Tóm tắt (Abstract)
 Đề tài **OS_SCH_03** xây dựng chương trình mô phỏng và trực quan hóa thuật toán lập lịch CPU theo độ ưu tiên (**Priority Scheduling**) ở cả hai biến thể **Non-preemptive** (không trưng dụng) và **Preemptive** (có trưng dụng). Mục tiêu của đồ án là chuẩn hóa mô hình tiến trình gắn với khái niệm khối điều khiển tiến trình (PCB) và vòng đời trạng thái trong môn Hệ điều hành, đồng thời làm rõ quy ước độ ưu tiên, cơ chế giải quyết tranh chấp (**tie-breaking**) và hiện tượng bỏ đói tiến trình (**starvation**). Hệ thống được thiết kế theo kiến trúc mô-đun bằng Python, hỗ trợ nạp và kiểm tra dữ liệu đầu vào từ tệp CSV, xử lý dữ liệu sai định dạng hoặc vi phạm ràng buộc, thực thi mô phỏng trên cùng một bộ dữ liệu cho hai biến thể và xuất biểu đồ Gantt cùng các chỉ số đánh giá như thời gian chờ, thời gian hoàn thành, thời gian đáp ứng và mức sử dụng CPU. Kết quả giúp người học quan sát trực tiếp sự đánh đổi giữa độ nhạy đáp ứng của lập lịch trưng dụng và chi phí chuyển ngữ cảnh.

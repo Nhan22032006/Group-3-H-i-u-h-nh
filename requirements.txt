@@ -1,0 +1,4 @@
+# Core data & model modules use Python standard library only (Python >= 3.10).
+# Optional packages for visualization, GUI, and testing (Member 2 & 3):
+matplotlib>=3.7.0
+pytest>=7.4.0

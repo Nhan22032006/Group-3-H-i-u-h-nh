@@ -15,7 +15,7 @@
 ### Danh sách thành viên & Vai trò
 | STT | Họ và tên | MSSV | Vai trò |
 | :--- | :--- | :--- | :--- |
-| 1 | `[Họ tên Thành viên 1 - Nhan22032006]` | `[MSSV]` | **Thành viên 1:** Mô hình, cấu trúc dữ liệu, CSV, kế hoạch & điều phối |
+| 1 | `[Họ tên Thành viên 1 - Đổng Thành Nhân]` | `[MSSV]` | **Thành viên 1:** mô hình và dữ liệu |
 | 2 | `[Họ tên Thành viên 2]` | `[MSSV]` | **Thành viên 2:** Thuật toán lập lịch, chỉ số đánh giá & kiểm thử |
 | 3 | `[Họ tên Thành viên 3]` | `[MSSV]` | **Thành viên 3:** Giao diện trực quan hóa (GUI), biểu đồ Gantt & hiệu năng |
 
